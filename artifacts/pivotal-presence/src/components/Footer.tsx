@@ -1,3 +1,4 @@
+import { Link } from 'wouter';
 import logo from '../../../../attached_assets/logo.png';
 
 export default function Footer() {
@@ -15,6 +16,12 @@ export default function Footer() {
         </div>
         
         <div className="flex items-center gap-6 text-sm font-medium text-foreground/80">
+          <Link
+            href="/privacy"
+            className="hover:text-foreground transition-colors"
+          >
+            Privacy Notice
+          </Link>
           <a 
             href="mailto:kevin@pivotalpresence.com" 
             className="hover:text-foreground transition-colors"
