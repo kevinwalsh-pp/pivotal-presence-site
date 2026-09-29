@@ -38,12 +38,14 @@ export default function Hero() {
           <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-semibold mb-8 tracking-tight text-foreground">
             Pivotal Presence
           </h1>
+          <h2 className="font-serif text-3xl md:text-4xl lg:text-[2.75rem] font-semibold leading-tight text-foreground mb-5">
+            Get seen. Get valued. Get promoted.
+          </h2>
           <p
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground/90 mb-12 max-w-3xl mx-auto"
             style={{ transitionDelay: '0.2s' }}
           >
-            <span className="block">Get seen. Get valued. Get promoted.</span>
-            <span className="block">Executive coaching for software engineering managers who want to manage up. Not through politics, but by being understood by the people above them.</span>
+            Executive coaching for software engineering managers who want to manage up. Not through politics, but by being understood by the people above them.
           </p>
           <div
             className="transition-all duration-1000 delay-300"
