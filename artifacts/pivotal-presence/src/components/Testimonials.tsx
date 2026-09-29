@@ -2,6 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 
 const testimonials = [
   {
+    quote: "I recently had the privilege of working with Kevin, and as an executive coach, Kevin's guidance helped me not only refine my leadership skills but also gain more confidence in my decision-making. Kevin is genuinely invested in a person's success and brings a perfect blend of empathy, wisdom, and strategy to every conversation. I'm grateful to Kevin for his support and highly recommend him to anyone looking to take their career to the next level.",
+    author: "Colin Murphy",
+    role: "Vice President, Software Engineering"
+  },
+  {
     quote: "I highly recommend Kevin for his remarkable ability to drive leadership growth through insightful guidance and strategic advice. Kevin's tailored coaching approach has significantly enhanced my leadership skills and overall effectiveness.",
     author: "Sameer Girn",
     role: "Director, Software Engineering"
