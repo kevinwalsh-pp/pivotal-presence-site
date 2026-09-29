@@ -4,7 +4,17 @@ const testimonials = [
   {
     quote: "I highly recommend Kevin for his remarkable ability to drive leadership growth through insightful guidance and strategic advice. Kevin's tailored coaching approach has significantly enhanced my leadership skills and overall effectiveness.",
     author: "Sameer Girn",
-    role: "Director"
+    role: "Director, Software Engineering"
+  },
+  {
+    quote: "Working with Kevin has been transformative — I've gotta say, it really hit home for me when he asked that one simple question about what I truly value as a leader. Rather than handing me answers, he helped me find them myself, step by step.\n\nI was standing at a major crossroads in my career and frankly, a bit lost. Kevin's coaching gave me the clarity, confidence, and motivation I needed to pick a direction and start moving. It wasn't magic — it was thoughtful, tough questions and practical next steps.",
+    author: "Jack Chen",
+    role: "Director, Software Engineering"
+  },
+  {
+    quote: "Kevin is a natural coach, and I would highly recommend working with him. He is a great listener, empathetic, a strong communicator, always engaged, and provided me with some great feedback and learnings.",
+    author: "David McGuinness",
+    role: "Director, Software Engineering"
   },
   {
     quote: "Kevin has an outstanding talent in fostering growth and transformation. A perceptive listener and seasoned expert in leadership development, he quickly grasps complex situational dynamics and tailors his guidance accordingly.",
@@ -12,24 +22,14 @@ const testimonials = [
     role: "Senior Vice President"
   },
   {
-    quote: "Working with Kevin has been transformative — I've gotta say, it really hit home for me when he asked that one simple question about what I truly value as a leader. Rather than handing me answers, he helped me find them myself, step by step.\n\nI was standing at a major crossroads in my career and frankly, a bit lost. Kevin's coaching gave me the clarity, confidence, and motivation I needed to pick a direction and start moving. It wasn't magic — it was thoughtful, tough questions and practical next steps.",
-    author: "Jack Chen",
-    role: "Director"
+    quote: "When I was working through a career change and struggling to gain traction, working with Kevin gave me clarity and support to take the necessary steps. He asked thoughtful questions and used processes that helped me understand what was holding me back and the steps to move forward. I’d gladly recommend Kevin to anyone looking for a coach who brings insight, presence, and a genuinely supportive approach.",
+    author: "Andrea O'Callaghan",
+    role: "Small Business Owner"
   },
   {
     quote: "When I started working with Kevin, everything in the business ran through me. Every decision, every difficult conversation, every task that felt quicker to do myself. Several months later, the business has a new structure with defined functions and managers, a trusted colleague now carries half of the sales load I used to carry alone, and I've made and followed through on the hardest people decision I've had to make as an owner.\n\nKevin's coaching goes deeper than business structure, he helped me understand the patterns underneath why I was holding everything, and gave me practical ways to change them. He challenges you directly but you always know he's on your side.\n\nIf you're a business owner whose company can't run without you, I'd strongly recommend working with him.",
     author: "John Sherry",
     role: "Director & Owner"
-  },
-  {
-    quote: "Kevin is a natural coach, and I would highly recommend working with him. He is a great listener, empathetic, a strong communicator, always engaged, and provided me with some great feedback and learnings.",
-    author: "David McGuinness",
-    role: "Director"
-  },
-  {
-    quote: "When I was working through a career change and struggling to gain traction, working with Kevin gave me clarity and support to take the necessary steps. He asked thoughtful questions and used processes that helped me understand what was holding me back and the steps to move forward. I’d gladly recommend Kevin to anyone looking for a coach who brings insight, presence, and a genuinely supportive approach.",
-    author: "Andrea O'Callaghan",
-    role: "Small Business Owner"
   }
 ];
 
