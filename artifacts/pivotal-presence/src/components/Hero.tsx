@@ -42,7 +42,8 @@ export default function Hero() {
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground/90 mb-12 max-w-3xl mx-auto"
             style={{ transitionDelay: '0.2s' }}
           >
-            Executive coaching and workplace mediation for leaders navigating constant change
+            <span className="block">Get seen. Get valued. Get promoted.</span>
+            <span className="block">Executive coaching for software engineering managers who want to manage up. Not through politics, but by being understood by the people above them.</span>
           </p>
           <div
             className="transition-all duration-1000 delay-300"
@@ -57,7 +58,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground px-10 py-4 text-lg font-medium rounded transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
             >
-              Book a Free Consultation
+              Book a Free 30-Minute Call
             </a>
           </div>
         </div>
