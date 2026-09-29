@@ -67,7 +67,7 @@ export default function Testimonials() {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 md:gap-10">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-10 items-start">
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
@@ -76,8 +76,8 @@ export default function Testimonials() {
               }`}
               style={{ transitionDelay: `${(index + 1) * 150}ms` }}
             >
-              <div className="bg-background p-8 md:p-10 rounded-sm shadow-lg h-full flex flex-col">
-                <div className="text-base md:text-lg text-foreground/80 leading-relaxed mb-6 flex-grow italic space-y-4">
+              <div className="bg-background p-8 md:p-10 rounded-sm shadow-lg flex flex-col">
+                <div className="text-base md:text-lg text-foreground/80 leading-relaxed mb-6 italic space-y-4">
                   {testimonial.quote.split('\n\n').map((para, i, arr) => (
                     <p key={i}>
                       {i === 0 && '"'}{para}{i === arr.length - 1 && '"'}

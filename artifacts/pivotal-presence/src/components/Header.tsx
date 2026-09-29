@@ -43,7 +43,7 @@ export default function Header() {
                 : 'text-foreground border-b border-foreground/30 hover:border-foreground pb-1'
             }`}
           >
-            Book Consultation
+            Book a Call
           </a>
         </nav>
       </div>
