@@ -53,19 +53,19 @@ export default function About() {
             
             <div className="space-y-6 text-base md:text-lg text-foreground/80 leading-relaxed">
               <p>
-                I spent 25 years in the tech industry leading teams through major transitions—telecoms, financial services, technology companies navigating constant disruption. I know what it feels like when the ground shifts beneath your leadership.
+                I spent 25+ years inside tech organisations, including Workday, Oracle and NETSCOUT, and more than a decade of it as a manager myself. I've been on both sides of the table: the manager whose work wasn't landing, and later the person deciding who got the next opportunity.
               </p>
               
               <p>
-                Now I work with senior leaders to build the human skills that make change navigable: clarity in complexity, confidence in uncertainty, and the ability to turn conflict into resolution rather than escalation.
+                I trained as an executive coach because I wanted to help people close that gap deliberately, not by accident. Now I work exclusively with software engineering managers on managing up: not sucking up, not playing politics, but getting seen, getting valued and, often, getting promoted.
               </p>
               
               <p>
-                My approach is systemic—your leadership doesn't happen in a vacuum. It's shaped by your team, your organization, your industry, and the wider forces at play. We work with that whole system, not just isolated behaviors.
+                My approach is systemic. Your career doesn't happen in a vacuum. It's shaped by your team, your organisation and the people above you, so we work with the whole system, not just isolated behaviours.
               </p>
               
               <p>
-                I also bring Gestalt techniques into the work: building self-awareness, presence, and the capacity to notice what's happening in real-time, not just reflect on it later.
+                I also bring Gestalt techniques into the work: building self-awareness, presence and the capacity to notice what's happening in real time, not just reflect on it later.
               </p>
 
               <div className="pt-8 border-t border-border mt-8">
