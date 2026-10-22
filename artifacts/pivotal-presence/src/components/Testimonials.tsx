@@ -2,6 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 
 const testimonials = [
   {
+    quote: "I worked with Kevin during a period of change in my career, and it was one of the best investments I've made in myself.\n\nKevin asks the questions that help you identify your strengths and bring your own value into sharp focus. He never tells you what to think but creates the space for you to get that clarity on the impact you've had, how to talk about it, and especially what you want next. That made a real difference when I made a recent move to Senior Manager.\n\nWith 25+ years in global tech, Kevin understands the pressures of leading in that world. He's warm, direct, and genuinely invested as a partner in your success. I'd recommend him to any manager who wants to lead with more clarity and confidence in the future you want to create.",
+    author: "Jim Quill",
+    role: "Senior Manager"
+  },
+  {
     quote: "Kevin is an exceptional leadership coach! Returning to work with him for a second time was an easy decision. I came to Kevin with a lot of uncertainty and doubt about my future career, and together we worked on creating a sense of purpose and direction. Kevin led each of our sessions with an open mind, a listening ear and thoughtful questions that helped me challenge my assumptions about myself.\n\nWhat stands out for me about Kevin is the relationship he fosters. He is there every step of the way, proactively following up in between sessions and providing the perfect balance of support and empowerment. Kevin was truly invested in my continued growth and I can't thank him enough!",
     author: "Jake Sweeney",
     role: "Software Engineering Manager"
