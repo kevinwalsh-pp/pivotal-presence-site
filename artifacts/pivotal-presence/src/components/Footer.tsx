@@ -11,7 +11,7 @@ export default function Footer() {
             <span>Pivotal Presence</span>
           </h2>
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Kevin Walsh. All rights reserved.
+            &copy; {Math.max(2027, new Date().getFullYear())} Kevin Walsh. All rights reserved.
           </p>
         </div>
         
