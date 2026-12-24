@@ -10,12 +10,12 @@ export default function Footer() {
             <img src={logo} alt="" className="w-8 h-8 object-contain" />
             <span>Pivotal Presence</span>
           </h2>
-          <p className="text-sm text-foreground/60">
+          <p className="text-sm text-muted-foreground">
             &copy; {new Date().getFullYear()} Kevin Walsh. All rights reserved.
           </p>
         </div>
         
-        <div className="flex items-center gap-6 text-sm font-medium text-foreground/80">
+        <div className="flex items-center gap-6 text-sm font-medium text-foreground">
           <Link
             href="/privacy"
             className="hover:text-foreground transition-colors"

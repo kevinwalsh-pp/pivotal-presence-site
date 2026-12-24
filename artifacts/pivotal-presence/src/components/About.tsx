@@ -23,7 +23,7 @@ export default function About() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-24 md:py-32 px-6 bg-background">
+    <section ref={sectionRef} className="py-24 md:py-32 px-6 bg-background overflow-x-clip">
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-5 gap-12 md:gap-16 items-start">
           {/* Image */}
@@ -51,7 +51,7 @@ export default function About() {
               About Kevin Walsh
             </h2>
             
-            <div className="space-y-6 text-base md:text-lg text-foreground/80 leading-relaxed">
+            <div className="space-y-6 text-base md:text-lg text-foreground leading-relaxed">
               <p>
                 I spent 25+ years inside tech organisations, including Workday, Oracle and NETSCOUT, and more than a decade of it as a manager myself. I've been on both sides of the table: the manager whose work wasn't landing, and later the person deciding who got the next opportunity.
               </p>
@@ -70,7 +70,7 @@ export default function About() {
 
               <div className="pt-8 border-t border-border mt-8">
                 <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">Credentials</h3>
-                <ul className="space-y-2 text-sm md:text-base text-foreground/70">
+                <ul className="space-y-2 text-sm md:text-base text-foreground">
                   <li>Certified EMCC Coach Practitioner</li>
                   <li>Certified Mediator (Mediators' Institute of Ireland)</li>
                   <li>Diploma in Business & Executive Coaching (UCD Smurfit)</li>

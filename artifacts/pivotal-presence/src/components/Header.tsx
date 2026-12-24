@@ -20,16 +20,16 @@ export default function Header() {
         isScrolled ? 'bg-background/95 backdrop-blur-sm shadow-sm py-4' : 'bg-transparent py-6'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div className="max-w-7xl mx-auto px-4 min-[360px]:px-6 flex justify-between items-center">
         <Link href="/" className="flex items-center gap-2 font-serif text-xl font-semibold tracking-wide text-foreground sm:gap-3 sm:text-2xl">
           <img src={logo} alt="" className="w-8 h-8 object-contain" />
-          <span className="whitespace-nowrap text-lg min-[420px]:text-xl sm:text-2xl">Pivotal Presence</span>
+          <span className="whitespace-nowrap text-base min-[360px]:text-lg min-[420px]:text-xl sm:text-2xl">Pivotal Presence</span>
         </Link>
         
         <nav aria-label="Main navigation" className="flex items-center gap-4 sm:gap-6">
           <Link
             href="/privacy"
-            className="text-sm font-medium text-foreground/75 transition-colors hover:text-foreground"
+            className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
           >
             Privacy Notice
           </Link>

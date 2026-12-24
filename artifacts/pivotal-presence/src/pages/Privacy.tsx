@@ -23,8 +23,8 @@ const processingPurposes = [
 const sectionClass = 'space-y-5';
 const headingClass = 'font-serif text-3xl md:text-4xl font-semibold text-foreground';
 const subheadingClass = 'font-serif text-xl md:text-2xl font-semibold text-foreground pt-2';
-const paragraphClass = 'text-base md:text-lg leading-relaxed text-foreground/80';
-const listClass = 'list-disc space-y-3 pl-6 text-base md:text-lg leading-relaxed text-foreground/80 marker:text-primary';
+const paragraphClass = 'text-base md:text-lg leading-relaxed text-foreground';
+const listClass = 'list-disc space-y-3 pl-6 text-base md:text-lg leading-relaxed text-foreground marker:text-primary';
 
 export default function Privacy() {
   useEffect(() => {
@@ -44,7 +44,7 @@ export default function Privacy() {
             <h1 className="font-serif text-5xl font-semibold tracking-tight text-foreground md:text-7xl">
               Privacy Policy
             </h1>
-            <p className="mt-5 text-lg text-foreground/60">Last updated: May 2026</p>
+            <p className="mt-5 text-lg text-muted-foreground">Last updated: May 2026</p>
           </header>
 
           <section aria-label="Data controller details" className="mb-16 rounded-sm border border-border bg-card p-6 shadow-sm md:p-8">
@@ -138,8 +138,8 @@ export default function Privacy() {
                     {processingPurposes.map(([purpose, basis, retention]) => (
                       <tr className="border-t border-border align-top" key={purpose}>
                         <td className="p-4 text-foreground/85">{purpose}</td>
-                        <td className="p-4 text-foreground/75">{basis}</td>
-                        <td className="p-4 text-foreground/75">{retention}</td>
+                        <td className="p-4 text-muted-foreground">{basis}</td>
+                        <td className="p-4 text-muted-foreground">{retention}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -150,7 +150,7 @@ export default function Privacy() {
             <section className={sectionClass}>
               <h2 className={headingClass}>4. Who We Share Your Data With</h2>
               <p className={paragraphClass}>We do not sell your personal data. We may share it in the following limited circumstances:</p>
-              <div className="space-y-5 text-base leading-relaxed text-foreground/80 md:text-lg">
+              <div className="space-y-5 text-base leading-relaxed text-foreground md:text-lg">
                 <p><strong className="text-foreground">Professional supervisor.</strong> Coaching session notes may be shared in anonymised form with our professional supervisor for the purposes of coach development and quality assurance. No identifying information is disclosed.</p>
                 <p><strong className="text-foreground">Third-party service providers.</strong> We use a small number of trusted third-party platforms to operate our services, including:</p>
               </div>
@@ -192,7 +192,7 @@ export default function Privacy() {
               <p className={paragraphClass}>
                 If you are not satisfied with our response, you have the right to lodge a complaint with the Data Protection Commission (DPC), the Irish supervisory authority for data protection:
               </p>
-              <p className="rounded-sm border-l-4 border-primary bg-card p-5 text-base leading-relaxed text-foreground/80 md:text-lg">
+              <p className="rounded-sm border-l-4 border-primary bg-card p-5 text-base leading-relaxed text-foreground md:text-lg">
                 Data Protection Commission &nbsp;|&nbsp;{' '}
                 <a className="underline decoration-primary/50 underline-offset-4 hover:decoration-primary" href="https://www.dataprotection.ie" target="_blank" rel="noopener noreferrer">www.dataprotection.ie</a>
                 {' '}&nbsp;|&nbsp; <a className="underline decoration-primary/50 underline-offset-4 hover:decoration-primary" href="tel:+353578684800">+353 57 868 4800</a>

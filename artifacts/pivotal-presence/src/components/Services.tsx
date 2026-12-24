@@ -32,7 +32,7 @@ export default function Services() {
           <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold mb-6 text-foreground">
             I don't do politics.
           </h2>
-          <p className="text-lg md:text-xl text-foreground/70 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-foreground max-w-3xl mx-auto leading-relaxed">
             Senior engineering leaders tell me this often. It sounds sensible. It is also what keeps good leaders buried in the weeds and out of the room when big decisions get made. Flatter orgs, leaner teams and frequent reorgs make the squeeze real.
           </p>
         </div>
@@ -48,7 +48,7 @@ export default function Services() {
             </h3>
             <div className="w-16 h-1 bg-primary"></div>
           </div>
-          <ul className="grid md:grid-cols-2 gap-x-12 gap-y-4 text-foreground/70">
+          <ul className="grid md:grid-cols-2 gap-x-12 gap-y-4 text-foreground">
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
               <span>Stop being the safety net every time delivery hits a snag</span>
@@ -87,7 +87,7 @@ export default function Services() {
         >
           <a
             href="mailto:kevin.walsh@pivotalpresence.com"
-            className="text-foreground/80 underline underline-offset-4 decoration-primary hover:text-primary transition-colors"
+            className="text-foreground underline underline-offset-4 decoration-primary hover:text-primary transition-colors"
           >
             Newer to management? Ask about The Pivotal Manager.
           </a>
@@ -102,7 +102,7 @@ export default function Services() {
           <h3 className="shrink-0 font-serif text-2xl md:text-3xl font-semibold text-foreground">
             Workplace Mediation
           </h3>
-          <p className="text-base leading-relaxed text-foreground/70">
+          <p className="text-base leading-relaxed text-foreground">
             When workplace disputes risk escalation, mediation offers a path to resolution that preserves relationships and avoids litigation.
           </p>
         </div>

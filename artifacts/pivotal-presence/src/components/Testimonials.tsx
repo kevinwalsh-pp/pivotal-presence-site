@@ -92,7 +92,7 @@ export default function Testimonials() {
               style={{ transitionDelay: `${(index + 1) * 150}ms` }}
             >
               <div className="bg-background p-8 md:p-10 rounded-sm shadow-lg flex flex-col">
-                <div className="text-base md:text-lg text-foreground/80 leading-relaxed mb-6 italic space-y-4">
+                <div className="text-base md:text-lg text-foreground leading-relaxed mb-6 italic space-y-4">
                   {testimonial.quote.split('\n\n').map((para, i, arr) => (
                     <p key={i}>
                       {i === 0 && '"'}{para}{i === arr.length - 1 && '"'}
@@ -101,7 +101,7 @@ export default function Testimonials() {
                 </div>
                 <div className="border-t border-border pt-4">
                   <p className="font-semibold text-foreground">{testimonial.author}</p>
-                  <p className="text-sm text-foreground/60">{testimonial.role}</p>
+                  <p className="text-sm text-muted-foreground">{testimonial.role}</p>
                 </div>
               </div>
             </div>
