@@ -30,10 +30,10 @@ export default function Services() {
           }`}
         >
           <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold mb-6 text-foreground">
-            Managing Up, Deliberately
+            I don't do politics.
           </h2>
           <p className="text-lg md:text-xl text-foreground/70 max-w-3xl mx-auto leading-relaxed">
-            Most software engineering managers were trained to manage down. Nobody teaches the other direction, and that's where careers stall.
+            Senior engineering leaders tell me this often. It sounds sensible. It is also what keeps good leaders buried in the weeds and out of the room when big decisions get made. Flatter orgs, leaner teams and frequent reorgs make the squeeze real.
           </p>
         </div>
 
@@ -44,33 +44,30 @@ export default function Services() {
         >
           <div className="mb-6">
             <h3 className="font-serif text-3xl md:text-4xl font-semibold mb-4 text-foreground">
-              Managing Up Coaching for Software Engineering Managers
+              One to One Coaching for Senior Engineering Leaders
             </h3>
             <div className="w-16 h-1 bg-primary"></div>
           </div>
-          <p className="text-base md:text-lg text-foreground/80 leading-relaxed mb-8">
-            For engineering managers who do great work but aren't being seen, valued or promoted.
-          </p>
           <ul className="grid md:grid-cols-2 gap-x-12 gap-y-4 text-foreground/70">
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Making your work visible to the people above you</span>
+              <span>Stop being the safety net every time delivery hits a snag</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Building a real advocate in the room where decisions get made</span>
+              <span>Stay technically sharp without doing the chasing</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Translating engineering reality into language senior leaders care about</span>
+              <span>Develop the leaders below you</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Understanding how your own manager thinks and what they need from you</span>
+              <span>Build real alignment with your CTO, VP or founder</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Navigating flatter orgs, fewer promotions and less room for error</span>
+              <span>Get into the conversation before priorities shift</span>
             </li>
           </ul>
           <a
@@ -82,6 +79,19 @@ export default function Services() {
             Book a Free 30-Minute Call
           </a>
         </div>
+
+        <p
+          className={`mt-6 text-center text-base md:text-lg transition-all duration-1000 delay-300 ${
+            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+          }`}
+        >
+          <a
+            href="mailto:kevin.walsh@pivotalpresence.com"
+            className="text-foreground/80 underline underline-offset-4 decoration-primary hover:text-primary transition-colors"
+          >
+            Newer to management? Ask about The Pivotal Manager.
+          </a>
+        </p>
 
         <div
           className={`mt-8 rounded-sm bg-secondary px-8 py-7 md:px-12 md:py-8 flex flex-col gap-3 md:flex-row md:items-center md:gap-8 transition-all duration-1000 delay-300 ${
