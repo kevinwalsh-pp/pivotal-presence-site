@@ -76,7 +76,7 @@ export default function Services() {
             rel="noopener noreferrer"
             className="inline-block mt-10 bg-primary hover:bg-primary/90 text-primary-foreground px-10 py-4 text-lg font-medium rounded transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
           >
-            Book a Free 30-Minute Call
+            Book a Pivotal Conversation
           </a>
         </div>
 

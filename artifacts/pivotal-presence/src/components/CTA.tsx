@@ -30,10 +30,10 @@ export default function CTA() {
           }`}
         >
           <h2 className="font-serif text-4xl md:text-6xl font-semibold mb-8">
-            Ready to be seen?
+            Ready to get out of the chasing?
           </h2>
           <p className="text-xl md:text-2xl font-light leading-relaxed mb-12 opacity-90 max-w-2xl mx-auto">
-            Book a free 30-minute conversation. No obligation. Most companies already have a learning budget that covers this, and I can help you make the case for it.
+            Thirty minutes, no obligation. Most companies already have a learning budget that covers this, and I can help you make the case for it.
           </p>
           
           <a
@@ -42,7 +42,7 @@ export default function CTA() {
             rel="noopener noreferrer"
             className="inline-block bg-background text-foreground hover:bg-background/90 px-10 py-4 text-lg font-medium rounded transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
           >
-            Book a Free 30-Minute Call
+            Book a Pivotal Conversation
           </a>
         </div>
       </div>

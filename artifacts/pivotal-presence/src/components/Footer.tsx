@@ -34,7 +34,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="hover:text-foreground transition-colors"
           >
-            Book a Call
+            Book a Pivotal Conversation
           </a>
         </div>
       </div>
