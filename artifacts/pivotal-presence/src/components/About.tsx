@@ -57,7 +57,7 @@ export default function About() {
               </p>
               
               <p>
-                I trained as an executive coach because I wanted to help people close that gap deliberately, not by accident. Now I work exclusively with software engineering managers on managing up: not sucking up, not playing politics, but getting seen, getting valued and, often, getting promoted.
+                Today I work one to one with engineering leaders. I won't hand you a textbook or tell you how to run your org. I hold up a clear mirror, so you can see where your time and attention go.
               </p>
               
               <p>
@@ -74,6 +74,7 @@ export default function About() {
                   <li>Certified EMCC Coach Practitioner</li>
                   <li>Certified Mediator (Mediators' Institute of Ireland)</li>
                   <li>Diploma in Business & Executive Coaching (UCD Smurfit)</li>
+                  <li>Advanced Diploma in Business & Executive Coaching (UCD Smurfit), in progress</li>
                   <li>Advanced Diploma in Mediation (King's Inns School of Law)</li>
                   <li>Professional Diploma in Leadership & Management (UCD)</li>
                   <li>PhD Chemistry, B.Sc.</li>
