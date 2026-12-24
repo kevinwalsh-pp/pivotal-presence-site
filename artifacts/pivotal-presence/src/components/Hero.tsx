@@ -35,17 +35,14 @@ export default function Hero() {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-semibold mb-8 tracking-tight text-foreground">
-            Pivotal Presence
+          <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance mb-6 text-foreground">
+            It's not about getting out of the code. It's about getting out of the chasing.
           </h1>
-          <h2 className="font-serif text-3xl md:text-4xl lg:text-[2.75rem] font-semibold leading-tight text-foreground mb-5">
-            Get seen. Get valued. Get promoted.
-          </h2>
           <p
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground/90 mb-12 max-w-3xl mx-auto"
             style={{ transitionDelay: '0.2s' }}
           >
-            Executive coaching for software engineering managers who want to manage up. Not through politics, but by being understood by the people above them.
+            Executive coaching for senior engineering managers, directors and VPs. Thrive as a player-coach and align with leadership without the politics.
           </p>
           <div
             className="transition-all duration-1000 delay-300"
@@ -60,7 +57,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground px-10 py-4 text-lg font-medium rounded transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
             >
-              Book a Free 30-Minute Call
+              Book a Pivotal Conversation
             </a>
           </div>
         </div>

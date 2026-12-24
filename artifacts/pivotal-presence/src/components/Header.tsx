@@ -23,7 +23,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
         <Link href="/" className="flex items-center gap-2 font-serif text-xl font-semibold tracking-wide text-foreground sm:gap-3 sm:text-2xl">
           <img src={logo} alt="" className="w-8 h-8 object-contain" />
-          <span className="hidden min-[420px]:inline">Pivotal Presence</span>
+          <span className="whitespace-nowrap text-lg min-[420px]:text-xl sm:text-2xl">Pivotal Presence</span>
         </Link>
         
         <nav aria-label="Main navigation" className="flex items-center gap-4 sm:gap-6">
