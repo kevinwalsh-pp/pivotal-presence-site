@@ -36,13 +36,13 @@ export default function Hero() {
           }`}
         >
           <h1 className="font-serif text-3xl min-[390px]:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance mb-6 text-foreground">
-            It's not about getting out of the code. It's about getting out of the chasing.
+            Get out of the weeds. Lead strategically.
           </h1>
           <p
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground mb-12 max-w-3xl mx-auto"
             style={{ transitionDelay: '0.2s' }}
           >
-            Executive coaching for senior engineering managers, directors and VPs. Get out of the weeds and become the strategic leader you want to be, without the politics.
+            Executive coaching for senior engineering managers, directors and VPs who are still expected to be technical. Make room to think ahead and shape decisions, without playing politics.
           </p>
           <div
             className="transition-all duration-1000 delay-300"
