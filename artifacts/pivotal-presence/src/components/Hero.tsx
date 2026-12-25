@@ -36,7 +36,7 @@ export default function Hero() {
           }`}
         >
           <h1 className="font-serif text-3xl min-[390px]:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance mb-6 text-foreground">
-            Get out of the weeds. Lead strategically.
+            Get Out Of The Weeds. Lead Strategically.
           </h1>
           <p
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground mb-12 max-w-3xl mx-auto"
