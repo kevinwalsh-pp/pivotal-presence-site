@@ -42,7 +42,7 @@ export default function Hero() {
             className="text-xl md:text-2xl lg:text-3xl font-light leading-relaxed text-foreground mb-12 max-w-3xl mx-auto"
             style={{ transitionDelay: '0.2s' }}
           >
-            Executive coaching for senior engineering managers, directors and VPs. Thrive as a player-coach and align with leadership without the politics.
+            Executive coaching for senior engineering managers, directors and VPs. Get out of the weeds and become the strategic leader you want to be, without the politics.
           </p>
           <div
             className="transition-all duration-1000 delay-300"

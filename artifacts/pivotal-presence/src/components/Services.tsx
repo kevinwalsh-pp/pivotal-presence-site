@@ -35,6 +35,9 @@ export default function Services() {
           <p className="text-lg md:text-xl text-foreground max-w-3xl mx-auto leading-relaxed">
             Senior engineering leaders tell me this often. It sounds sensible. It is also what keeps good leaders buried in the weeds and out of the room when big decisions get made. Flatter orgs, leaner teams and frequent reorgs make the squeeze real.
           </p>
+          <p className="mt-4 text-lg md:text-xl text-foreground max-w-3xl mx-auto leading-relaxed">
+            When you're in the middle of every escalation, there's no headroom to think ahead. Great work gets done, and you're still blindsided by the next reorg.
+          </p>
         </div>
 
         <div
@@ -48,26 +51,29 @@ export default function Services() {
             </h3>
             <div className="w-16 h-1 bg-primary"></div>
           </div>
+          <h4 className="font-serif text-xl md:text-2xl font-semibold mb-5 text-foreground">
+            What being strategic looks like
+          </h4>
           <ul className="grid md:grid-cols-2 gap-x-12 gap-y-4 text-foreground">
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Stop being the safety net every time delivery hits a snag</span>
+              <span>You shape priorities before they're decided</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Stay technically sharp without doing the chasing</span>
+              <span>You have visibility without needing to be involved in everything</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Develop the leaders below you</span>
+              <span>Your leaders own delivery, so you have room to think ahead</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Build real alignment with your CTO, VP or founder</span>
+              <span>Your CTO, VP or founder hears from you early, not only when something slips</span>
             </li>
             <li className="flex items-start">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-              <span>Get into the conversation before priorities shift</span>
+              <span>You stay technically credible without being the safety net</span>
             </li>
           </ul>
           <a
