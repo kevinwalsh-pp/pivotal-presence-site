@@ -23,7 +23,7 @@ export default function Footer() {
             Privacy Notice
           </Link>
           <a 
-            href="mailto:kevin@pivotalpresence.com" 
+            href="mailto:kevin.walsh@pivotalpresence.com" 
             className="hover:text-foreground transition-colors"
           >
             Contact
